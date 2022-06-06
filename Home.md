@@ -46,7 +46,7 @@ curl -b ./cookie_vendor1 -X GET "http://localhost:9000/vendor/vaccine/Vaccine1"
 curl -X POST "http://localhost:9000/home/login" -H "Content-Type: application/json" -d '{"email": "nurse1@gmail.com", "password": "123456"}' --cookie-jar ./cookie_nurse1
 ```
 ```
-curl -X POST "http://localhost:9000/home/login" -H "Content-Type: application/json" -d "{"\email\": \"nurse1@gmail.com\", \"password\": \"123456\"}" --cookie-jar ./cookie_nurse1
+curl -X POST "http://localhost:9000/home/login" -H "Content-Type: application/json" -d "{\"email\": \"nurse1@gmail.com\", \"password\": \"123456\"}" --cookie-jar ./cookie_nurse1
 ```
 ## The nurse1 queries vaccine by name:
 ```
