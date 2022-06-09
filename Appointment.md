@@ -1,4 +1,8 @@
 # Windows cmd
+## A patient finds available vaccines
+```
+curl -b ./cookie_patient1 -X GET "http://localhost:9000/patient/vaccine/findAvailableVaccines"
+```
 ## A patient finds available appointment time by vaccine center id
 ```
 curl -b ./cookie_patient1 -X GET "http://localhost:9000/patient/appointment/findSlotByVaccineCenterId/1"
