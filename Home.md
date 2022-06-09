@@ -23,6 +23,10 @@ curl -b ./cookie_admin -X POST "http://localhost:9000/admin/account" -H "Content
 ```
 curl -b ./cookie_admin -X POST "http://localhost:9000/admin/account" -H "Content-Type: application/json" -d "{\"firstName\": \"Vendor\", \"lastName\": \"Number 1\", \"email\": \"vendor1@gmail.com\", \"password\": \"123456\", \"role\": \"VENDOR\"}"
 ```
+## System Admin creates a vaccine information:
+```
+curl -b ./cookie_admin -X POST "http://localhost:9000/admin/vaccine" -H "Content-Type: application/json" -d '{"name": "Vaccine2", "description": "Vaccine 2 Description"}'
+```
 ## The vendor1 login:
 ```
 curl -X POST "http://localhost:9000/home/login" -H "Content-Type: application/json" -d '{"email": "vendor1@gmail.com", "password": "123456"}' --cookie-jar ./cookie_vendor1
