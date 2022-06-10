@@ -92,3 +92,10 @@ curl -b ./cookie_patient1 -X GET "http://localhost:9000/patient/vaccine/Vaccine1
 ```
 curl -b ./cookie_patient1 -X POST "http://localhost:9000/patient/appointment/create" -H "Content-Type: application/json" -d "{\"slot\": {\"id\": 6},\"vaccine\": {\"id\": 1}}"
 ```
+
+## Finding Vaccine to a Corresponding Disease:
+
+```
+curl -b ./cookie_patient1 -X GET "http://localhost:9001/patient/disease/{disease_name}/vaccine"
+
+```
