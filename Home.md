@@ -96,6 +96,6 @@ curl -b ./cookie_patient1 -X POST "http://localhost:9000/patient/appointment/cre
 ## Finding Vaccine to a Corresponding Disease:
 
 ```
-curl -b ./cookie_patient1 -X GET "http://localhost:9001/patient/disease/{disease_name}/vaccine"
+curl -b ./cookie_patient1 -X GET "http://localhost:9000/patient/disease/{disease_name}/vaccine"
 
 ```
