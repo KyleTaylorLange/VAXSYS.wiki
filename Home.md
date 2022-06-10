@@ -63,8 +63,9 @@ curl -b ./cookie_nurse1 -X GET "http://localhost:9000/nurse/vaccine/Vaccine1"
 ## The nurse1 queries all vaccines
 ```
 curl -b ./cookie_nurse1 -X GET "http://localhost:9000/nurse/vaccine?page=0&size=20"
-
+```
 ## Nurse creates an appointment slot for 20:30 at the Vaccine Center with ID 2
+```
 curl -X POST "http://localhost:9000/nurse/slot" -H "Content-Type: application/json" -d "{\"time\": \"20:30\",\"vaccineCenter\": {\"id\": 2}}" -b ./cookie_nurse1
 ```
 ## Patient1 registers account:
