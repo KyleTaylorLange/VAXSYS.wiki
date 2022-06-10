@@ -87,3 +87,8 @@ curl -X POST "http://localhost:9000/home/login" -H "Content-Type: application/js
 ```
 curl -b ./cookie_patient1 -X GET "http://localhost:9000/patient/vaccine/Vaccine1"
 ```
+
+## Patient1 creates a new appointment for slot ID 6 with vaccine ID 1:
+```
+curl -b ./cookie_patient1 -X POST "http://localhost:9000/patient/appointment/create" -H "Content-Type: application/json" -d "{\"slot\": {\"id\": 6},\"vaccine\": {\"id\": 1}}"
+```
